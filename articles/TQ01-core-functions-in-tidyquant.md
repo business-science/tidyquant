@@ -131,7 +131,7 @@ aapl_prices  <- tq_get("AAPL", get = "stock.prices", from = " 1990-01-01")
 aapl_prices 
 ```
 
-    ## # A tibble: 9,276 × 8
+    ## # A tibble: 9,296 × 8
     ##    symbol date        open  high   low close    volume adjusted
     ##    <chr>  <date>     <dbl> <dbl> <dbl> <dbl>     <dbl>    <dbl>
     ##  1 AAPL   1990-01-02 0.315 0.335 0.312 0.333 183198400    0.260
@@ -140,11 +140,11 @@ aapl_prices
     ##  4 AAPL   1990-01-05 0.337 0.342 0.330 0.337 123312000    0.264
     ##  5 AAPL   1990-01-08 0.335 0.339 0.330 0.339 101572800    0.265
     ##  6 AAPL   1990-01-09 0.339 0.339 0.330 0.336  86139200    0.263
-    ##  7 AAPL   1990-01-10 0.336 0.336 0.319 0.321 199718400    0.252
+    ##  7 AAPL   1990-01-10 0.336 0.336 0.319 0.321 199718400    0.251
     ##  8 AAPL   1990-01-11 0.324 0.324 0.308 0.308 211052800    0.241
     ##  9 AAPL   1990-01-12 0.306 0.310 0.301 0.308 171897600    0.241
     ## 10 AAPL   1990-01-15 0.308 0.319 0.306 0.306 161739200    0.239
-    ## # ℹ 9,266 more rows
+    ## # ℹ 9,286 more rows
 
 We can get multiple stocks:
 
@@ -160,10 +160,10 @@ stocks
     ##    symbol date        open  high   low close    volume adjusted
     ##    <chr>  <date>     <dbl> <dbl> <dbl> <dbl>     <dbl>    <dbl>
     ##  1 AAPL   2013-01-02  19.8  19.8  19.3  19.6 560518000     16.6
-    ##  2 AAPL   2013-01-03  19.6  19.6  19.3  19.4 352965200     16.4
+    ##  2 AAPL   2013-01-03  19.6  19.6  19.3  19.4 352965200     16.3
     ##  3 AAPL   2013-01-04  19.2  19.2  18.8  18.8 594333600     15.9
     ##  4 AAPL   2013-01-07  18.6  18.9  18.4  18.7 484156400     15.8
-    ##  5 AAPL   2013-01-08  18.9  19.0  18.6  18.8 458707200     15.9
+    ##  5 AAPL   2013-01-08  18.9  19.0  18.6  18.8 458707200     15.8
     ##  6 AAPL   2013-01-09  18.7  18.8  18.4  18.5 407604400     15.6
     ##  7 AAPL   2013-01-10  18.9  18.9  18.4  18.7 601146000     15.8
     ##  8 AAPL   2013-01-11  18.6  18.8  18.5  18.6 350506800     15.7
@@ -204,7 +204,7 @@ if (tibble::is_tibble(wti_price_usd)) {
 }
 ```
 
-    ## # A tibble: 2,822 × 3
+    ## # A tibble: 2,842 × 3
     ##    symbol     date       price
     ##    <chr>      <date>     <dbl>
     ##  1 DCOILWTICO 2016-01-04  36.8
@@ -217,7 +217,7 @@ if (tibble::is_tibble(wti_price_usd)) {
     ##  8 DCOILWTICO 2016-01-13  30.4
     ##  9 DCOILWTICO 2016-01-14  31.2
     ## 10 DCOILWTICO 2016-01-15  29.4
-    ## # ℹ 2,812 more rows
+    ## # ℹ 2,832 more rows
 
 ### 2.3 Nasdaq Data Link (Quandl) API
 
@@ -568,7 +568,7 @@ if (tibble::is_tibble(wti_prices)) {
 }
 ```
 
-    ## # A tibble: 130 × 2
+    ## # A tibble: 131 × 2
     ##    date       `WTI Price`
     ##    <date>           <dbl>
     ##  1 2016-01-29        33.7
@@ -581,7 +581,7 @@ if (tibble::is_tibble(wti_prices)) {
     ##  8 2016-08-31        44.7
     ##  9 2016-09-30        47.7
     ## 10 2016-10-31        46.8
-    ## # ℹ 120 more rows
+    ## # ℹ 121 more rows
 
 ### 3.2 Mutate Quantitative Data, tq_mutate
 

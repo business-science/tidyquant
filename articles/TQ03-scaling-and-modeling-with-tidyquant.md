@@ -60,7 +60,7 @@ c("AAPL", "GOOG", "META") %>%
     ##  3 AAPL   2016-01-06  25.1  25.6  25.0  25.2 273829600     22.6
     ##  4 AAPL   2016-01-07  24.7  25.0  24.1  24.1 324377600     21.7
     ##  5 AAPL   2016-01-08  24.6  24.8  24.2  24.2 283192000     21.8
-    ##  6 AAPL   2016-01-11  24.7  24.8  24.3  24.6 198957600     22.2
+    ##  6 AAPL   2016-01-11  24.7  24.8  24.3  24.6 198957600     22.1
     ##  7 AAPL   2016-01-12  25.1  25.2  24.7  25.0 196616800     22.5
     ##  8 AAPL   2016-01-13  25.1  25.3  24.3  24.3 249758400     21.9
     ##  9 AAPL   2016-01-14  24.5  25.1  23.9  24.9 252680400     22.4
@@ -113,7 +113,7 @@ stock_list %>%
     ##  3 AAPL   Technology 2016-01-06  25.1  25.6  25.0  25.2 273829600     22.6
     ##  4 AAPL   Technology 2016-01-07  24.7  25.0  24.1  24.1 324377600     21.7
     ##  5 AAPL   Technology 2016-01-08  24.6  24.8  24.2  24.2 283192000     21.8
-    ##  6 AAPL   Technology 2016-01-11  24.7  24.8  24.3  24.6 198957600     22.2
+    ##  6 AAPL   Technology 2016-01-11  24.7  24.8  24.3  24.6 198957600     22.1
     ##  7 AAPL   Technology 2016-01-12  25.1  25.2  24.7  25.0 196616800     22.5
     ##  8 AAPL   Technology 2016-01-13  25.1  25.3  24.3  24.3 249758400     21.9
     ##  9 AAPL   Technology 2016-01-14  24.5  25.1  23.9  24.9 252680400     22.4
@@ -132,16 +132,16 @@ tq_index("DOW")
     ## # A tibble: 31 × 8
     ##    symbol company      identifier sedol weight sector shares_held local_currency
     ##    <chr>  <chr>        <chr>      <chr>  <dbl> <chr>        <dbl> <chr>         
-    ##  1 GS     GOLDMAN SAC… 38141G104  2407… 0.105  -          5179069 USD           
-    ##  2 CAT    CATERPILLAR… 149123101  2180… 0.0735 -          5179069 USD           
-    ##  3 MSFT   MICROSOFT C… 594918104  2588… 0.0602 -          5179069 USD           
-    ##  4 AMGN   AMGEN INC    031162100  2023… 0.0523 -          5179069 USD           
-    ##  5 UNH    UNITEDHEALT… 91324P102  2917… 0.0466 -          5179069 USD           
-    ##  6 V      VISA INC CL… 92826C839  B2PZ… 0.0466 -          5179069 USD           
-    ##  7 TRV    TRAVELERS C… 89417E109  2769… 0.0452 -          5179069 USD           
-    ##  8 AAPL   APPLE INC    037833100  2046… 0.0396 -          5179069 USD           
-    ##  9 JPM    JPMORGAN CH… 46625H100  2190… 0.0390 -          5179069 USD           
-    ## 10 SHW    SHERWIN WIL… 824348106  2804… 0.0375 -          5179069 USD           
+    ##  1 GS     GOLDMAN SAC… 38141G104  2407… 0.0951 -          5193904 USD           
+    ##  2 CAT    CATERPILLAR… 149123101  2180… 0.0657 -          5193904 USD           
+    ##  3 MSFT   MICROSOFT C… 594918104  2588… 0.0576 -          5193904 USD           
+    ##  4 AMGN   AMGEN INC    031162100  2023… 0.0554 -          5193904 USD           
+    ##  5 V      VISA INC CL… 92826C839  B2PZ… 0.0502 -          5193904 USD           
+    ##  6 TRV    TRAVELERS C… 89417E109  2769… 0.0476 -          5193904 USD           
+    ##  7 SHW    SHERWIN WIL… 824348106  2804… 0.0425 -          5193904 USD           
+    ##  8 HD     HOME DEPOT … 437076102  2434… 0.0423 -          5193904 USD           
+    ##  9 AAPL   APPLE INC    037833100  2046… 0.0419 -          5193904 USD           
+    ## 10 UNH    UNITEDHEALT… 91324P102  2917… 0.0411 -          5193904 USD           
     ## # ℹ 21 more rows
 
 …or, get an exchange.
@@ -162,20 +162,20 @@ tq_index("DOW") %>%
     tq_get(get = "stock.prices")
 ```
 
-    ## # A tibble: 8,169 × 15
+    ## # A tibble: 8,229 × 15
     ##    symbol company      identifier sedol weight sector shares_held local_currency
     ##    <chr>  <chr>        <chr>      <chr>  <dbl> <chr>        <dbl> <chr>         
-    ##  1 GS     GOLDMAN SAC… 38141G104  2407…  0.105 -          5179069 USD           
-    ##  2 GS     GOLDMAN SAC… 38141G104  2407…  0.105 -          5179069 USD           
-    ##  3 GS     GOLDMAN SAC… 38141G104  2407…  0.105 -          5179069 USD           
-    ##  4 GS     GOLDMAN SAC… 38141G104  2407…  0.105 -          5179069 USD           
-    ##  5 GS     GOLDMAN SAC… 38141G104  2407…  0.105 -          5179069 USD           
-    ##  6 GS     GOLDMAN SAC… 38141G104  2407…  0.105 -          5179069 USD           
-    ##  7 GS     GOLDMAN SAC… 38141G104  2407…  0.105 -          5179069 USD           
-    ##  8 GS     GOLDMAN SAC… 38141G104  2407…  0.105 -          5179069 USD           
-    ##  9 GS     GOLDMAN SAC… 38141G104  2407…  0.105 -          5179069 USD           
-    ## 10 GS     GOLDMAN SAC… 38141G104  2407…  0.105 -          5179069 USD           
-    ## # ℹ 8,159 more rows
+    ##  1 GS     GOLDMAN SAC… 38141G104  2407… 0.0951 -          5193904 USD           
+    ##  2 GS     GOLDMAN SAC… 38141G104  2407… 0.0951 -          5193904 USD           
+    ##  3 GS     GOLDMAN SAC… 38141G104  2407… 0.0951 -          5193904 USD           
+    ##  4 GS     GOLDMAN SAC… 38141G104  2407… 0.0951 -          5193904 USD           
+    ##  5 GS     GOLDMAN SAC… 38141G104  2407… 0.0951 -          5193904 USD           
+    ##  6 GS     GOLDMAN SAC… 38141G104  2407… 0.0951 -          5193904 USD           
+    ##  7 GS     GOLDMAN SAC… 38141G104  2407… 0.0951 -          5193904 USD           
+    ##  8 GS     GOLDMAN SAC… 38141G104  2407… 0.0951 -          5193904 USD           
+    ##  9 GS     GOLDMAN SAC… 38141G104  2407… 0.0951 -          5193904 USD           
+    ## 10 GS     GOLDMAN SAC… 38141G104  2407… 0.0951 -          5193904 USD           
+    ## # ℹ 8,219 more rows
     ## # ℹ 7 more variables: date <date>, open <dbl>, high <dbl>, low <dbl>,
     ## #   close <dbl>, volume <dbl>, adjusted <dbl>
 
@@ -278,13 +278,13 @@ AAPL
     ## # A tibble: 2,518 × 8
     ##    symbol date        open  high   low close     volume adjusted
     ##    <chr>  <date>     <dbl> <dbl> <dbl> <dbl>      <dbl>    <dbl>
-    ##  1 AAPL   2007-01-03  3.08  3.09  2.92  2.99 1238319600     2.51
+    ##  1 AAPL   2007-01-03  3.08  3.09  2.92  2.99 1238319600     2.50
     ##  2 AAPL   2007-01-04  3.00  3.07  2.99  3.06  847260400     2.56
     ##  3 AAPL   2007-01-05  3.06  3.08  3.01  3.04  834741600     2.54
-    ##  4 AAPL   2007-01-08  3.07  3.09  3.05  3.05  797106800     2.56
+    ##  4 AAPL   2007-01-08  3.07  3.09  3.05  3.05  797106800     2.55
     ##  5 AAPL   2007-01-09  3.09  3.32  3.04  3.31 3349298400     2.77
     ##  6 AAPL   2007-01-10  3.38  3.49  3.34  3.46 2952880000     2.90
-    ##  7 AAPL   2007-01-11  3.43  3.46  3.40  3.42 1440252800     2.87
+    ##  7 AAPL   2007-01-11  3.43  3.46  3.40  3.42 1440252800     2.86
     ##  8 AAPL   2007-01-12  3.38  3.39  3.33  3.38 1312690400     2.83
     ##  9 AAPL   2007-01-16  3.42  3.47  3.41  3.47 1244076400     2.90
     ## 10 AAPL   2007-01-17  3.48  3.49  3.39  3.39 1646260000     2.84
@@ -365,7 +365,7 @@ mod
     ## 
     ## Coefficients:
     ## (Intercept)   year(date)  
-    ##    58.86282     -0.02915
+    ##    58.86279     -0.02915
 
 We can utilize the `broom` package to get “tidy” data from the model.
 There’s three primary functions:
@@ -438,11 +438,11 @@ stocks_tbl
     ## # A tibble: 5 × 8
     ##   symbol company      identifier sedol  weight sector shares_held local_currency
     ##   <chr>  <chr>        <chr>      <chr>   <dbl> <chr>        <dbl> <chr>         
-    ## 1 NCLH   NORWEGIAN C… G66721104  B9CG… 1.27e-4 -          5650597 USD           
-    ## 2 AMT    AMERICAN TO… 03027X100  B7FB… 1.30e-3 -          5694691 USD           
-    ## 3 CTSH   COGNIZANT T… 192446102  2257… 4.23e-4 -          5490616 USD           
-    ## 4 PKG    PACKAGING C… 695156109  2504… 3.39e-4 -          1082093 USD           
-    ## 5 BAX    BAXTER INTE… 071813109  2085… 1.84e-4 -          6342388 USD
+    ## 1 FOX    FOX CORP   … 35137L204  BJJM… 1.26e-4 -          1660643 USD           
+    ## 2 MRNA   MODERNA INC  60770K107  BGSX… 1.35e-3 -          4588893 USD           
+    ## 3 EXPE   EXPEDIA GRO… 30212P303  B748… 4.50e-4 -          1418646 USD           
+    ## 4 KHC    KRAFT HEINZ… 500754106  BYRY… 3.64e-4 -         10698247 USD           
+    ## 5 MKC    MCCORMICK +… 579780206  2550… 2.02e-4 -          3157165 USD
 
 We can now apply our analysis function to the stocks using
 [`dplyr::mutate()`](https://dplyr.tidyverse.org/reference/mutate.html)
@@ -479,15 +479,13 @@ stocks_model_stats <- stocks_tbl %>%
 stocks_model_stats
 ```
 
-    ## # A tibble: 5 × 7
-    ## # Groups:   symbol, company [5]
+    ## # A tibble: 3 × 7
+    ## # Groups:   symbol, company [3]
     ##   symbol company                   data     estimate std.error statistic p.value
     ##   <chr>  <chr>                     <list>      <dbl>     <dbl>     <dbl>   <dbl>
-    ## 1 PKG    PACKAGING CORP OF AMERICA <tibble>  0.0246     0.0431     0.569   0.585
-    ## 2 AMT    AMERICAN TOWER CORP       <tibble>  0.00889    0.0235     0.378   0.716
-    ## 3 CTSH   COGNIZANT TECH SOLUTIONS… <tibble>  0.00794    0.0482     0.165   0.873
-    ## 4 BAX    BAXTER INTERNATIONAL INC  <tibble>  0.00242    0.0160     0.151   0.884
-    ## 5 NCLH   NORWEGIAN CRUISE LINE HO… <tibble> -0.209      0.0823    -2.53    0.127
+    ## 1 KHC    KRAFT HEINZ CO/THE        <tibble>   0.190   NaN        NaN     NaN    
+    ## 2 EXPE   EXPEDIA GROUP INC         <tibble>   0.0272    0.0767     0.355   0.732
+    ## 3 MKC    MCCORMICK + CO NON VTG S… <tibble>   0.0142    0.0131     1.08    0.310
 
 We’re done! We now have the coefficient of the linear regression that
 tracks the direction of the trend line. We can easily extend this type
@@ -518,7 +516,7 @@ an `NA` value is returned when an error is generated along with a
 tq_get("XYZ", "stock.prices")
 ```
 
-    ## # A tibble: 2,723 × 8
+    ## # A tibble: 2,743 × 8
     ##    symbol date        open  high   low close  volume adjusted
     ##    <chr>  <date>     <dbl> <dbl> <dbl> <dbl>   <dbl>    <dbl>
     ##  1 XYZ    2016-01-04  12.8  12.9  12.1  12.2 2751500     12.2
@@ -531,7 +529,7 @@ tq_get("XYZ", "stock.prices")
     ##  8 XYZ    2016-01-13  12.1  12.2  11.1  11.6 2095200     11.6
     ##  9 XYZ    2016-01-14  11.5  11.6  10.8  10.8 1604900     10.8
     ## 10 XYZ    2016-01-15  10.6  10.8  10.1  10.3 1203700     10.3
-    ## # ℹ 2,713 more rows
+    ## # ℹ 2,733 more rows
 
 ### Pros and Cons to Built-In Error-Handling
 
@@ -567,7 +565,7 @@ c("AAPL", "GOOG", "BAD APPLE") %>%
     ## cannot open the connection
     ##  Removing BAD APPLE.
 
-    ## # A tibble: 5,446 × 8
+    ## # A tibble: 5,486 × 8
     ##    symbol date        open  high   low close    volume adjusted
     ##    <chr>  <date>     <dbl> <dbl> <dbl> <dbl>     <dbl>    <dbl>
     ##  1 AAPL   2016-01-04  25.7  26.3  25.5  26.3 270597600     23.7
@@ -575,12 +573,12 @@ c("AAPL", "GOOG", "BAD APPLE") %>%
     ##  3 AAPL   2016-01-06  25.1  25.6  25.0  25.2 273829600     22.6
     ##  4 AAPL   2016-01-07  24.7  25.0  24.1  24.1 324377600     21.7
     ##  5 AAPL   2016-01-08  24.6  24.8  24.2  24.2 283192000     21.8
-    ##  6 AAPL   2016-01-11  24.7  24.8  24.3  24.6 198957600     22.2
+    ##  6 AAPL   2016-01-11  24.7  24.8  24.3  24.6 198957600     22.1
     ##  7 AAPL   2016-01-12  25.1  25.2  24.7  25.0 196616800     22.5
     ##  8 AAPL   2016-01-13  25.1  25.3  24.3  24.3 249758400     21.9
     ##  9 AAPL   2016-01-14  24.5  25.1  23.9  24.9 252680400     22.4
     ## 10 AAPL   2016-01-15  24.0  24.4  23.8  24.3 319335600     21.8
-    ## # ℹ 5,436 more rows
+    ## # ℹ 5,476 more rows
 
 Now switching `complete_cases = FALSE` will retain any errors as `NA`
 values in a nested data frame. Notice that the error message and output
@@ -599,7 +597,7 @@ c("AAPL", "GOOG", "BAD APPLE") %>%
     ## ! x = 'BAD APPLE', get = 'stock.prices': Error in getSymbols.yahoo(Symbols = "BAD APPLE", env = <environment>, : Unable to import "BAD APPLE".
     ## cannot open the connection
 
-    ## # A tibble: 5,447 × 8
+    ## # A tibble: 5,487 × 8
     ##    symbol date        open  high   low close    volume adjusted
     ##    <chr>  <date>     <dbl> <dbl> <dbl> <dbl>     <dbl>    <dbl>
     ##  1 AAPL   2016-01-04  25.7  26.3  25.5  26.3 270597600     23.7
@@ -607,12 +605,12 @@ c("AAPL", "GOOG", "BAD APPLE") %>%
     ##  3 AAPL   2016-01-06  25.1  25.6  25.0  25.2 273829600     22.6
     ##  4 AAPL   2016-01-07  24.7  25.0  24.1  24.1 324377600     21.7
     ##  5 AAPL   2016-01-08  24.6  24.8  24.2  24.2 283192000     21.8
-    ##  6 AAPL   2016-01-11  24.7  24.8  24.3  24.6 198957600     22.2
+    ##  6 AAPL   2016-01-11  24.7  24.8  24.3  24.6 198957600     22.1
     ##  7 AAPL   2016-01-12  25.1  25.2  24.7  25.0 196616800     22.5
     ##  8 AAPL   2016-01-13  25.1  25.3  24.3  24.3 249758400     21.9
     ##  9 AAPL   2016-01-14  24.5  25.1  23.9  24.9 252680400     22.4
     ## 10 AAPL   2016-01-15  24.0  24.4  23.8  24.3 319335600     21.8
-    ## # ℹ 5,437 more rows
+    ## # ℹ 5,477 more rows
 
 In both cases, the prudent user will review the warnings to determine
 what happened and whether or not this is acceptable. In the
