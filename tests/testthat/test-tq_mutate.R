@@ -91,6 +91,36 @@ test_that("Test 1.1 returns correct column names", {
     expect_equal(colnames(test1.1), test1.1_names)
 })
 
+test_that("tq_mutate preserves compound column names like ATR trueHigh/trueLow and stoch slowD", {
+    fb <- FANG %>%
+        dplyr::filter(symbol == "META")
+
+    res_atr <- fb %>%
+        tq_mutate(select = c(high, low, close), mutate_fun = ATR, n = 20)
+
+    expect_equal(
+        colnames(res_atr),
+        c(colnames(fb), "tr", "atr", "trueHigh", "trueLow")
+    )
+
+    res_atr_dup <- res_atr %>%
+        tq_mutate(select = c(high, low, close), mutate_fun = ATR, n = 14)
+
+    expect_equal(
+        colnames(res_atr_dup),
+        c(colnames(fb), "tr", "atr", "trueHigh", "trueLow",
+          "tr..1", "atr..1", "trueHigh..1", "trueLow..1")
+    )
+
+    res_stoch <- fb %>%
+        tq_mutate(select = c(high, low, close), mutate_fun = stoch)
+
+    expect_equal(
+        colnames(res_stoch),
+        c(colnames(fb), "fastK", "fastD", "slowD")
+    )
+})
+
 test_that("Test 1.2 grouped data frames are same with mutate and tq_mutate", {
     expect_equal(test1.2a, test1.2b)
 })
