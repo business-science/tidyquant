@@ -86,7 +86,7 @@
                         <h4 data-toc-skip class="author">Matt
 Dancho</h4>
             
-            <h4 data-toc-skip class="date">2026-12-01</h4>
+            <h4 data-toc-skip class="date">2027-01-01</h4>
       
       <small class="dont-index">Source: <a href="https://github.com/business-science/tidyquant/blob/master/vignettes/TQ03-scaling-and-modeling-with-tidyquant.Rmd" class="external-link"><code>vignettes/TQ03-scaling-and-modeling-with-tidyquant.Rmd</code></a></small>
       <div class="d-none name"><code>TQ03-scaling-and-modeling-with-tidyquant.Rmd</code></div>
@@ -219,16 +219,16 @@ stock prices.</p>
 <pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 31 × 8</span></span></span>
 <span><span class="co">##    symbol company      identifier sedol weight sector shares_held local_currency</span></span>
 <span><span class="co">##    <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>  <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>        <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>      <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>  <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>        <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>         </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 1</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">1</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 2</span> CAT    CATERPILLAR… 149123101  2180… 0.065<span style="text-decoration: underline;">7</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 3</span> MSFT   MICROSOFT C… 594918104  2588… 0.057<span style="text-decoration: underline;">6</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 4</span> AMGN   AMGEN INC    031162100  2023… 0.055<span style="text-decoration: underline;">4</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 5</span> V      VISA INC CL… 92826C839  B2PZ… 0.050<span style="text-decoration: underline;">2</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 6</span> TRV    TRAVELERS C… 89417E109  2769… 0.047<span style="text-decoration: underline;">6</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 7</span> SHW    SHERWIN WIL… 824348106  2804… 0.042<span style="text-decoration: underline;">5</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 8</span> HD     HOME DEPOT … 437076102  2434… 0.042<span style="text-decoration: underline;">3</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 9</span> AAPL   APPLE INC    037833100  2046… 0.041<span style="text-decoration: underline;">9</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;">10</span> UNH    UNITEDHEALT… 91324P102  2917… 0.041<span style="text-decoration: underline;">1</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 1</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">3</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 2</span> CAT    CATERPILLAR… 149123101  2180… 0.068<span style="text-decoration: underline;">1</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 3</span> AMGN   AMGEN INC    031162100  2023… 0.056<span style="text-decoration: underline;">1</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 4</span> MSFT   MICROSOFT C… 594918104  2588… 0.054<span style="text-decoration: underline;">8</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 5</span> V      VISA INC CL… 92826C839  B2PZ… 0.052<span style="text-decoration: underline;">6</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 6</span> TRV    TRAVELERS C… 89417E109  2769… 0.045<span style="text-decoration: underline;">7</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 7</span> UNH    UNITEDHEALT… 91324P102  2917… 0.041<span style="text-decoration: underline;">5</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 8</span> AAPL   APPLE INC    037833100  2046… 0.040<span style="text-decoration: underline;">3</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 9</span> SHW    SHERWIN WIL… 824348106  2804… 0.040<span style="text-decoration: underline;">0</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;">10</span> HD     HOME DEPOT … 437076102  2434… 0.038<span style="text-decoration: underline;">5</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
 <span><span class="co">## <span style="color: #949494;"># ℹ 21 more rows</span></span></span></code></pre>
 <p>…or, get an exchange.</p>
 <div class="sourceCode" id="cb10"><pre class="downlit sourceCode r">
@@ -241,20 +241,20 @@ the vignette.</em></p>
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/tq_index.html">tq_index</a></span><span class="op">(</span><span class="st">"DOW"</span><span class="op">)</span> <span class="op"><a href="../reference/pipe.html">%&gt;%</a></span></span>
 <span>    <span class="fu"><a href="https://dplyr.tidyverse.org/reference/slice.html" class="external-link">slice</a></span><span class="op">(</span><span class="fl">1</span><span class="op">:</span><span class="fl">3</span><span class="op">)</span> <span class="op"><a href="../reference/pipe.html">%&gt;%</a></span></span>
 <span>    <span class="fu"><a href="../reference/tq_get.html">tq_get</a></span><span class="op">(</span>get <span class="op">=</span> <span class="st">"stock.prices"</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 8,229 × 15</span></span></span>
+<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 7,539 × 15</span></span></span>
 <span><span class="co">##    symbol company      identifier sedol weight sector shares_held local_currency</span></span>
 <span><span class="co">##    <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>  <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>        <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>      <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>  <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>        <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>         </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 1</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">1</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 2</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">1</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 3</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">1</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 4</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">1</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 5</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">1</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 6</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">1</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 7</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">1</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 8</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">1</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 9</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">1</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;">10</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">1</span> -          5<span style="text-decoration: underline;">193</span>904 USD           </span></span>
-<span><span class="co">## <span style="color: #949494;"># ℹ 8,219 more rows</span></span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 1</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">3</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 2</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">3</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 3</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">3</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 4</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">3</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 5</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">3</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 6</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">3</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 7</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">3</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 8</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">3</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 9</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">3</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;">10</span> GS     GOLDMAN SAC… 38141G104  2407… 0.095<span style="text-decoration: underline;">3</span> -          5<span style="text-decoration: underline;">312</span>584 USD           </span></span>
+<span><span class="co">## <span style="color: #949494;"># ℹ 7,529 more rows</span></span></span>
 <span><span class="co">## <span style="color: #949494;"># ℹ 7 more variables: date &lt;date&gt;, open &lt;dbl&gt;, high &lt;dbl&gt;, low &lt;dbl&gt;,</span></span></span>
 <span><span class="co">## <span style="color: #949494;">#   close &lt;dbl&gt;, volume &lt;dbl&gt;, adjusted &lt;dbl&gt;</span></span></span></code></pre>
 <p>You can use any applicable “getter” to get data for <strong>every
@@ -469,11 +469,11 @@ S&amp;P500 with a call to <code><a href="https://dplyr.tidyverse.org/reference/s
 <pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 5 × 8</span></span></span>
 <span><span class="co">##   symbol company      identifier sedol  weight sector shares_held local_currency</span></span>
 <span><span class="co">##   <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>  <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>        <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>      <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>        <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>         </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;">1</span> FOX    FOX CORP   … 35137L204  BJJM… 1.26<span style="color: #949494;">e</span><span style="color: #BB0000;">-4</span> -          1<span style="text-decoration: underline;">660</span>643 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;">2</span> MRNA   MODERNA INC  60770K107  BGSX… 1.35<span style="color: #949494;">e</span><span style="color: #BB0000;">-3</span> -          4<span style="text-decoration: underline;">588</span>893 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;">3</span> EXPE   EXPEDIA GRO… 30212P303  B748… 4.50<span style="color: #949494;">e</span><span style="color: #BB0000;">-4</span> -          1<span style="text-decoration: underline;">418</span>646 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;">4</span> KHC    KRAFT HEINZ… 500754106  BYRY… 3.64<span style="color: #949494;">e</span><span style="color: #BB0000;">-4</span> -         10<span style="text-decoration: underline;">698</span>247 USD           </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;">5</span> MKC    MCCORMICK +… 579780206  2550… 2.02<span style="color: #949494;">e</span><span style="color: #BB0000;">-4</span> -          3<span style="text-decoration: underline;">157</span>165 USD</span></span></code></pre>
+<span><span class="co">## <span style="color: #BCBCBC;">1</span> FOX    FOX CORP   … 35137L204  BJJM… 1.41<span style="color: #949494;">e</span><span style="color: #BB0000;">-4</span> -          1<span style="text-decoration: underline;">646</span>993 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;">2</span> ELV    ELEVANCE HE… 036752103  BSPH… 1.34<span style="color: #949494;">e</span><span style="color: #BB0000;">-3</span> -          2<span style="text-decoration: underline;">647</span>987 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;">3</span> CINF   CINCINNATI … 172062101  2196… 4.37<span style="color: #949494;">e</span><span style="color: #BB0000;">-4</span> -          1<span style="text-decoration: underline;">881</span>424 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;">4</span> XYL    XYLEM INC    98419M100  B3P2… 3.48<span style="color: #949494;">e</span><span style="color: #BB0000;">-4</span> -          2<span style="text-decoration: underline;">810</span>802 USD           </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;">5</span> CLX    CLOROX COMP… 189054109  2204… 1.98<span style="color: #949494;">e</span><span style="color: #BB0000;">-4</span> -          1<span style="text-decoration: underline;">494</span>285 USD</span></span></code></pre>
 <p>We can now apply our analysis function to the stocks using
 <code><a href="https://dplyr.tidyverse.org/reference/mutate.html" class="external-link">dplyr::mutate()</a></code> and <code><a href="https://purrr.tidyverse.org/reference/map.html" class="external-link">purrr::map()</a></code>. The
 <code><a href="https://dplyr.tidyverse.org/reference/mutate.html" class="external-link">mutate()</a></code> function adds a column to our tibble, and the
@@ -503,13 +503,14 @@ arrange the data for our viewing.</p>
 <span>    <span class="fu"><a href="https://dplyr.tidyverse.org/reference/select.html" class="external-link">select</a></span><span class="op">(</span><span class="op">-</span><span class="va">term</span><span class="op">)</span></span>
 <span></span>
 <span><span class="va">stocks_model_stats</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 3 × 7</span></span></span>
-<span><span class="co">## <span style="color: #949494;"># Groups:   symbol, company [3]</span></span></span>
+<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 4 × 7</span></span></span>
+<span><span class="co">## <span style="color: #949494;"># Groups:   symbol, company [4]</span></span></span>
 <span><span class="co">##   symbol company                   data     estimate std.error statistic p.value</span></span>
 <span><span class="co">##   <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>  <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>                     <span style="color: #949494; font-style: italic;">&lt;list&gt;</span>      <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span></span></span>
-<span><span class="co">## <span style="color: #BCBCBC;">1</span> KHC    KRAFT HEINZ CO/THE        <span style="color: #949494;">&lt;tibble&gt;</span>   0.190   <span style="color: #BB0000;">NaN</span>        <span style="color: #BB0000;">NaN</span>     <span style="color: #BB0000;">NaN</span>    </span></span>
-<span><span class="co">## <span style="color: #BCBCBC;">2</span> EXPE   EXPEDIA GROUP INC         <span style="color: #949494;">&lt;tibble&gt;</span>   0.027<span style="text-decoration: underline;">2</span>    0.076<span style="text-decoration: underline;">7</span>     0.355   0.732</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;">3</span> MKC    MCCORMICK + CO NON VTG S… <span style="color: #949494;">&lt;tibble&gt;</span>   0.014<span style="text-decoration: underline;">2</span>    0.013<span style="text-decoration: underline;">1</span>     1.08    0.310</span></span></code></pre>
+<span><span class="co">## <span style="color: #BCBCBC;">1</span> CINF   CINCINNATI FINANCIAL CORP <span style="color: #949494;">&lt;tibble&gt;</span>   0.044<span style="text-decoration: underline;">6</span>    0.016<span style="text-decoration: underline;">8</span>     2.66   0.028<span style="text-decoration: underline;">9</span></span></span>
+<span><span class="co">## <span style="color: #BCBCBC;">2</span> ELV    ELEVANCE HEALTH INC       <span style="color: #949494;">&lt;tibble&gt;</span>   0.039<span style="text-decoration: underline;">6</span>    0.035<span style="text-decoration: underline;">3</span>     1.12   0.293 </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;">3</span> XYL    XYLEM INC                 <span style="color: #949494;">&lt;tibble&gt;</span>   0.024<span style="text-decoration: underline;">2</span>    0.032<span style="text-decoration: underline;">9</span>     0.736  0.503 </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;">4</span> CLX    CLOROX COMPANY            <span style="color: #949494;">&lt;tibble&gt;</span>   0.015<span style="text-decoration: underline;">7</span>    0.012<span style="text-decoration: underline;">4</span>     1.27   0.241</span></span></code></pre>
 <p>We’re done! We now have the coefficient of the linear regression that
 tracks the direction of the trend line. We can easily extend this type
 of analysis to larger lists or stock indexes. For example, the entire
@@ -536,20 +537,20 @@ returned when an error is generated along with a <em>gentle error
 warning</em>.</p>
 <div class="sourceCode" id="cb34"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/tq_get.html">tq_get</a></span><span class="op">(</span><span class="st">"XYZ"</span>, <span class="st">"stock.prices"</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 2,743 × 8</span></span></span>
+<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 2,513 × 8</span></span></span>
 <span><span class="co">##    symbol date        open  high   low close  volume adjusted</span></span>
 <span><span class="co">##    <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>  <span style="color: #949494; font-style: italic;">&lt;date&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>    <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span></span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 1</span> XYZ    2016-01-04  12.8  12.9  12.1  12.2 2<span style="text-decoration: underline;">751</span>500     12.2</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 2</span> XYZ    2016-01-05  12.2  12.3  11.5  11.5 2<span style="text-decoration: underline;">352</span>800     11.5</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 3</span> XYZ    2016-01-06  11.5  11.6  11.0  11.5 1<span style="text-decoration: underline;">850</span>600     11.5</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 4</span> XYZ    2016-01-07  11.1  11.4  11    11.2 1<span style="text-decoration: underline;">636</span>000     11.2</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 5</span> XYZ    2016-01-08  11.2  11.5  11.2  11.3  <span style="text-decoration: underline;">587</span>300     11.3</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 6</span> XYZ    2016-01-11  11.4  11.9  11.4  11.8 1<span style="text-decoration: underline;">676</span>900     11.8</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 7</span> XYZ    2016-01-12  11.9  12.2  11.7  12.1 2<span style="text-decoration: underline;">136</span>100     12.1</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 8</span> XYZ    2016-01-13  12.1  12.2  11.1  11.6 2<span style="text-decoration: underline;">095</span>200     11.6</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 9</span> XYZ    2016-01-14  11.5  11.6  10.8  10.8 1<span style="text-decoration: underline;">604</span>900     10.8</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;">10</span> XYZ    2016-01-15  10.6  10.8  10.1  10.3 1<span style="text-decoration: underline;">203</span>700     10.3</span></span>
-<span><span class="co">## <span style="color: #949494;"># ℹ 2,733 more rows</span></span></span></code></pre>
+<span><span class="co">## <span style="color: #BCBCBC;"> 1</span> XYZ    2017-01-03  13.8  14.0  13.7  13.8 3<span style="text-decoration: underline;">363</span>900     13.8</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 2</span> XYZ    2017-01-04  13.9  14.3  13.7  14.2 4<span style="text-decoration: underline;">977</span>400     14.2</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 3</span> XYZ    2017-01-05  14.2  14.6  14.0  14.6 5<span style="text-decoration: underline;">779</span>800     14.6</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 4</span> XYZ    2017-01-06  14.6  15.1  14.5  15   6<span style="text-decoration: underline;">382</span>200     15  </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 5</span> XYZ    2017-01-09  15.0  15.2  14.9  15.1 4<span style="text-decoration: underline;">960</span>200     15.1</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 6</span> XYZ    2017-01-10  15.1  15.5  14.7  14.9 6<span style="text-decoration: underline;">739</span>900     14.9</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 7</span> XYZ    2017-01-11  14.9  15.0  14.7  14.9 3<span style="text-decoration: underline;">952</span>600     14.9</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 8</span> XYZ    2017-01-12  14.8  14.9  14.5  14.7 2<span style="text-decoration: underline;">324</span>800     14.7</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 9</span> XYZ    2017-01-13  14.8  14.9  14.7  14.8 1<span style="text-decoration: underline;">921</span>400     14.8</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;">10</span> XYZ    2017-01-17  14.7  14.8  14.5  14.7 3<span style="text-decoration: underline;">198</span>900     14.7</span></span>
+<span><span class="co">## <span style="color: #949494;"># ℹ 2,503 more rows</span></span></span></code></pre>
 <div class="section level3">
 <h3 id="pros-and-cons-to-built-in-error-handling">Pros and Cons to Built-In Error-Handling<a class="anchor" aria-label="anchor" href="#pros-and-cons-to-built-in-error-handling"></a>
 </h3>
@@ -581,20 +582,20 @@ results.</p>
 <span><span class="co">## <span style="color: #BBBB00;">!</span> x = 'BAD APPLE', get = 'stock.prices': Error in getSymbols.yahoo(Symbols = "BAD APPLE", env = &lt;environment&gt;, : Unable to import "BAD APPLE".</span></span>
 <span><span class="co">## cannot open the connection</span></span>
 <span><span class="co">##  Removing BAD APPLE.</span></span></code></pre>
-<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 5,486 × 8</span></span></span>
+<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 5,026 × 8</span></span></span>
 <span><span class="co">##    symbol date        open  high   low close    volume adjusted</span></span>
 <span><span class="co">##    <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>  <span style="color: #949494; font-style: italic;">&lt;date&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>    <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span></span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 1</span> AAPL   2016-01-04  25.7  26.3  25.5  26.3 270<span style="text-decoration: underline;">597</span>600     23.7</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 2</span> AAPL   2016-01-05  26.4  26.5  25.6  25.7 223<span style="text-decoration: underline;">164</span>000     23.1</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 3</span> AAPL   2016-01-06  25.1  25.6  25.0  25.2 273<span style="text-decoration: underline;">829</span>600     22.6</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 4</span> AAPL   2016-01-07  24.7  25.0  24.1  24.1 324<span style="text-decoration: underline;">377</span>600     21.7</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 5</span> AAPL   2016-01-08  24.6  24.8  24.2  24.2 283<span style="text-decoration: underline;">192</span>000     21.8</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 6</span> AAPL   2016-01-11  24.7  24.8  24.3  24.6 198<span style="text-decoration: underline;">957</span>600     22.1</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 7</span> AAPL   2016-01-12  25.1  25.2  24.7  25.0 196<span style="text-decoration: underline;">616</span>800     22.5</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 8</span> AAPL   2016-01-13  25.1  25.3  24.3  24.3 249<span style="text-decoration: underline;">758</span>400     21.9</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 9</span> AAPL   2016-01-14  24.5  25.1  23.9  24.9 252<span style="text-decoration: underline;">680</span>400     22.4</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;">10</span> AAPL   2016-01-15  24.0  24.4  23.8  24.3 319<span style="text-decoration: underline;">335</span>600     21.8</span></span>
-<span><span class="co">## <span style="color: #949494;"># ℹ 5,476 more rows</span></span></span></code></pre>
+<span><span class="co">## <span style="color: #BCBCBC;"> 1</span> AAPL   2017-01-03  29.0  29.1  28.7  29.0 115<span style="text-decoration: underline;">127</span>600     26.7</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 2</span> AAPL   2017-01-04  29.0  29.1  28.9  29.0  84<span style="text-decoration: underline;">472</span>400     26.6</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 3</span> AAPL   2017-01-05  29.0  29.2  29.0  29.2  88<span style="text-decoration: underline;">774</span>400     26.8</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 4</span> AAPL   2017-01-06  29.2  29.5  29.1  29.5 127<span style="text-decoration: underline;">007</span>600     27.1</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 5</span> AAPL   2017-01-09  29.5  29.9  29.5  29.7 134<span style="text-decoration: underline;">247</span>600     27.3</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 6</span> AAPL   2017-01-10  29.7  29.8  29.6  29.8  97<span style="text-decoration: underline;">848</span>400     27.4</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 7</span> AAPL   2017-01-11  29.7  30.0  29.6  29.9 110<span style="text-decoration: underline;">354</span>400     27.5</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 8</span> AAPL   2017-01-12  29.7  29.8  29.6  29.8 108<span style="text-decoration: underline;">344</span>800     27.4</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 9</span> AAPL   2017-01-13  29.8  29.9  29.7  29.8 104<span style="text-decoration: underline;">447</span>600     27.3</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;">10</span> AAPL   2017-01-17  29.6  30.1  29.6  30   137<span style="text-decoration: underline;">759</span>200     27.6</span></span>
+<span><span class="co">## <span style="color: #949494;"># ℹ 5,016 more rows</span></span></span></code></pre>
 <p>Now switching <code>complete_cases = FALSE</code> will retain any
 errors as <code>NA</code> values in a nested data frame. Notice that the
 error message and output change. The error message now states that the
@@ -608,20 +609,20 @@ data structure.</p>
 <span><span class="co">## Caused by warning:</span></span>
 <span><span class="co">## <span style="color: #BBBB00;">!</span> x = 'BAD APPLE', get = 'stock.prices': Error in getSymbols.yahoo(Symbols = "BAD APPLE", env = &lt;environment&gt;, : Unable to import "BAD APPLE".</span></span>
 <span><span class="co">## cannot open the connection</span></span></code></pre>
-<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 5,487 × 8</span></span></span>
+<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 5,027 × 8</span></span></span>
 <span><span class="co">##    symbol date        open  high   low close    volume adjusted</span></span>
 <span><span class="co">##    <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>  <span style="color: #949494; font-style: italic;">&lt;date&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>    <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span></span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 1</span> AAPL   2016-01-04  25.7  26.3  25.5  26.3 270<span style="text-decoration: underline;">597</span>600     23.7</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 2</span> AAPL   2016-01-05  26.4  26.5  25.6  25.7 223<span style="text-decoration: underline;">164</span>000     23.1</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 3</span> AAPL   2016-01-06  25.1  25.6  25.0  25.2 273<span style="text-decoration: underline;">829</span>600     22.6</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 4</span> AAPL   2016-01-07  24.7  25.0  24.1  24.1 324<span style="text-decoration: underline;">377</span>600     21.7</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 5</span> AAPL   2016-01-08  24.6  24.8  24.2  24.2 283<span style="text-decoration: underline;">192</span>000     21.8</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 6</span> AAPL   2016-01-11  24.7  24.8  24.3  24.6 198<span style="text-decoration: underline;">957</span>600     22.1</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 7</span> AAPL   2016-01-12  25.1  25.2  24.7  25.0 196<span style="text-decoration: underline;">616</span>800     22.5</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 8</span> AAPL   2016-01-13  25.1  25.3  24.3  24.3 249<span style="text-decoration: underline;">758</span>400     21.9</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 9</span> AAPL   2016-01-14  24.5  25.1  23.9  24.9 252<span style="text-decoration: underline;">680</span>400     22.4</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;">10</span> AAPL   2016-01-15  24.0  24.4  23.8  24.3 319<span style="text-decoration: underline;">335</span>600     21.8</span></span>
-<span><span class="co">## <span style="color: #949494;"># ℹ 5,477 more rows</span></span></span></code></pre>
+<span><span class="co">## <span style="color: #BCBCBC;"> 1</span> AAPL   2017-01-03  29.0  29.1  28.7  29.0 115<span style="text-decoration: underline;">127</span>600     26.7</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 2</span> AAPL   2017-01-04  29.0  29.1  28.9  29.0  84<span style="text-decoration: underline;">472</span>400     26.6</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 3</span> AAPL   2017-01-05  29.0  29.2  29.0  29.2  88<span style="text-decoration: underline;">774</span>400     26.8</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 4</span> AAPL   2017-01-06  29.2  29.5  29.1  29.5 127<span style="text-decoration: underline;">007</span>600     27.1</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 5</span> AAPL   2017-01-09  29.5  29.9  29.5  29.7 134<span style="text-decoration: underline;">247</span>600     27.3</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 6</span> AAPL   2017-01-10  29.7  29.8  29.6  29.8  97<span style="text-decoration: underline;">848</span>400     27.4</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 7</span> AAPL   2017-01-11  29.7  30.0  29.6  29.9 110<span style="text-decoration: underline;">354</span>400     27.5</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 8</span> AAPL   2017-01-12  29.7  29.8  29.6  29.8 108<span style="text-decoration: underline;">344</span>800     27.4</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 9</span> AAPL   2017-01-13  29.8  29.9  29.7  29.8 104<span style="text-decoration: underline;">447</span>600     27.3</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;">10</span> AAPL   2017-01-17  29.6  30.1  29.6  30   137<span style="text-decoration: underline;">759</span>200     27.6</span></span>
+<span><span class="co">## <span style="color: #949494;"># ℹ 5,017 more rows</span></span></span></code></pre>
 <p>In both cases, the prudent user will review the warnings to determine
 what happened and whether or not this is acceptable. In the
 <code>complete_cases = FALSE</code> example, if the user attempts to

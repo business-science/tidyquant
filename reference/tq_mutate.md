@@ -198,20 +198,20 @@ if (tibble::is_tibble(wti_prices)) {
 } else {
     message("Economic data unavailable; skipping web-dependent example.")
 }
-#> # A tibble: 2,842 × 4
+#> # A tibble: 2,606 × 4
 #>    symbol     date       price lag.xts
 #>    <chr>      <date>     <dbl>   <dbl>
-#>  1 DCOILWTICO 2016-01-04  36.8    NA  
-#>  2 DCOILWTICO 2016-01-05  36.0    36.8
-#>  3 DCOILWTICO 2016-01-06  34.0    36.0
-#>  4 DCOILWTICO 2016-01-07  33.3    34.0
-#>  5 DCOILWTICO 2016-01-08  33.2    33.3
-#>  6 DCOILWTICO 2016-01-11  31.4    33.2
-#>  7 DCOILWTICO 2016-01-12  30.4    31.4
-#>  8 DCOILWTICO 2016-01-13  30.4    30.4
-#>  9 DCOILWTICO 2016-01-14  31.2    30.4
-#> 10 DCOILWTICO 2016-01-15  29.4    31.2
-#> # ℹ 2,832 more rows
+#>  1 DCOILWTICO 2017-01-03  52.4    NA  
+#>  2 DCOILWTICO 2017-01-04  53.3    52.4
+#>  3 DCOILWTICO 2017-01-05  53.8    53.3
+#>  4 DCOILWTICO 2017-01-06  54.0    53.8
+#>  5 DCOILWTICO 2017-01-09  52.0    54.0
+#>  6 DCOILWTICO 2017-01-10  50.8    52.0
+#>  7 DCOILWTICO 2017-01-11  52.2    50.8
+#>  8 DCOILWTICO 2017-01-12  53.0    52.2
+#>  9 DCOILWTICO 2017-01-13  52.4    53.0
+#> 10 DCOILWTICO 2017-01-16  NA      52.4
+#> # ℹ 2,596 more rows
 
 # Example 4: Using tq_mutate to apply a rolling regression
 fb_returns <- fb_stock_prices %>%

@@ -86,7 +86,7 @@
                         <h4 data-toc-skip class="author">Matt
 Dancho</h4>
             
-            <h4 data-toc-skip class="date">2026-12-01</h4>
+            <h4 data-toc-skip class="date">2027-01-01</h4>
       
       <small class="dont-index">Source: <a href="https://github.com/business-science/tidyquant/blob/master/vignettes/TQ01-core-functions-in-tidyquant.Rmd" class="external-link"><code>vignettes/TQ01-core-functions-in-tidyquant.Rmd</code></a></small>
       <div class="d-none name"><code>TQ01-core-functions-in-tidyquant.Rmd</code></div>
@@ -203,7 +203,7 @@ Yahoo Finance.</p>
 <div class="sourceCode" id="cb8"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">aapl_prices</span>  <span class="op">&lt;-</span> <span class="fu"><a href="../reference/tq_get.html">tq_get</a></span><span class="op">(</span><span class="st">"AAPL"</span>, get <span class="op">=</span> <span class="st">"stock.prices"</span>, from <span class="op">=</span> <span class="st">" 1990-01-01"</span><span class="op">)</span></span>
 <span><span class="va">aapl_prices</span> </span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 9,296 × 8</span></span></span>
+<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 9,318 × 8</span></span></span>
 <span><span class="co">##    symbol date        open  high   low close    volume adjusted</span></span>
 <span><span class="co">##    <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>  <span style="color: #949494; font-style: italic;">&lt;date&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>    <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span></span></span>
 <span><span class="co">## <span style="color: #BCBCBC;"> 1</span> AAPL   1990-01-02 0.315 0.335 0.312 0.333 183<span style="text-decoration: underline;">198</span>400    0.260</span></span>
@@ -216,7 +216,7 @@ Yahoo Finance.</p>
 <span><span class="co">## <span style="color: #BCBCBC;"> 8</span> AAPL   1990-01-11 0.324 0.324 0.308 0.308 211<span style="text-decoration: underline;">052</span>800    0.241</span></span>
 <span><span class="co">## <span style="color: #BCBCBC;"> 9</span> AAPL   1990-01-12 0.306 0.310 0.301 0.308 171<span style="text-decoration: underline;">897</span>600    0.241</span></span>
 <span><span class="co">## <span style="color: #BCBCBC;">10</span> AAPL   1990-01-15 0.308 0.319 0.306 0.306 161<span style="text-decoration: underline;">739</span>200    0.239</span></span>
-<span><span class="co">## <span style="color: #949494;"># ℹ 9,286 more rows</span></span></span></code></pre>
+<span><span class="co">## <span style="color: #949494;"># ℹ 9,308 more rows</span></span></span></code></pre>
 <p>We can get multiple stocks:</p>
 <div class="sourceCode" id="cb10"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">stocks</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"AAPL"</span>, <span class="st">"META"</span>, <span class="st">"NFLX"</span><span class="op">)</span> <span class="op"><a href="../reference/pipe.html">%&gt;%</a></span></span>
@@ -261,20 +261,20 @@ Prices</a> are shown below.</p>
 <span><span class="op">}</span> <span class="kw">else</span> <span class="op">{</span></span>
 <span>    <span class="fu">tibble</span><span class="fu">::</span><span class="fu"><a href="https://tibble.tidyverse.org/reference/tibble.html" class="external-link">tibble</a></span><span class="op">(</span><span class="op">)</span></span>
 <span><span class="op">}</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 2,842 × 3</span></span></span>
+<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 2,606 × 3</span></span></span>
 <span><span class="co">##    symbol     date       price</span></span>
 <span><span class="co">##    <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>      <span style="color: #949494; font-style: italic;">&lt;date&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span></span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 1</span> DCOILWTICO 2016-01-04  36.8</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 2</span> DCOILWTICO 2016-01-05  36.0</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 3</span> DCOILWTICO 2016-01-06  34.0</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 4</span> DCOILWTICO 2016-01-07  33.3</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 5</span> DCOILWTICO 2016-01-08  33.2</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 6</span> DCOILWTICO 2016-01-11  31.4</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 7</span> DCOILWTICO 2016-01-12  30.4</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 8</span> DCOILWTICO 2016-01-13  30.4</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 9</span> DCOILWTICO 2016-01-14  31.2</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;">10</span> DCOILWTICO 2016-01-15  29.4</span></span>
-<span><span class="co">## <span style="color: #949494;"># ℹ 2,832 more rows</span></span></span></code></pre>
+<span><span class="co">## <span style="color: #BCBCBC;"> 1</span> DCOILWTICO 2017-01-03  52.4</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 2</span> DCOILWTICO 2017-01-04  53.3</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 3</span> DCOILWTICO 2017-01-05  53.8</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 4</span> DCOILWTICO 2017-01-06  54.0</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 5</span> DCOILWTICO 2017-01-09  52.0</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 6</span> DCOILWTICO 2017-01-10  50.8</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 7</span> DCOILWTICO 2017-01-11  52.2</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 8</span> DCOILWTICO 2017-01-12  53.0</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 9</span> DCOILWTICO 2017-01-13  52.4</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;">10</span> DCOILWTICO 2017-01-16  <span style="color: #BB0000;">NA</span>  </span></span>
+<span><span class="co">## <span style="color: #949494;"># ℹ 2,596 more rows</span></span></span></code></pre>
 </div>
 <div class="section level3">
 <h3 id="nasdaq-data-link-quandl-api">2.3 Nasdaq Data Link (Quandl) API<a class="anchor" aria-label="anchor" href="#nasdaq-data-link-quandl-api"></a>
@@ -604,20 +604,20 @@ price column to the <code>to.period</code> mutate function.</p>
 <span><span class="op">}</span> <span class="kw">else</span> <span class="op">{</span></span>
 <span>    <span class="fu">tibble</span><span class="fu">::</span><span class="fu"><a href="https://tibble.tidyverse.org/reference/tibble.html" class="external-link">tibble</a></span><span class="op">(</span><span class="op">)</span></span>
 <span><span class="op">}</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 131 × 2</span></span></span>
+<pre><code><span><span class="co">## <span style="color: #949494;"># A tibble: 120 × 2</span></span></span>
 <span><span class="co">##    date       `WTI Price`</span></span>
 <span><span class="co">##    <span style="color: #949494; font-style: italic;">&lt;date&gt;</span>           <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span></span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 1</span> 2016-01-29        33.7</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 2</span> 2016-02-29        32.7</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 3</span> 2016-03-31        36.9</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 4</span> 2016-04-29        46.0</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 5</span> 2016-05-31        49.1</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 6</span> 2016-06-30        48.3</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 7</span> 2016-07-29        41.5</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 8</span> 2016-08-31        44.7</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;"> 9</span> 2016-09-30        47.7</span></span>
-<span><span class="co">## <span style="color: #BCBCBC;">10</span> 2016-10-31        46.8</span></span>
-<span><span class="co">## <span style="color: #949494;"># ℹ 121 more rows</span></span></span></code></pre>
+<span><span class="co">## <span style="color: #BCBCBC;"> 1</span> 2017-01-31        52.8</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 2</span> 2017-02-28        54  </span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 3</span> 2017-03-31        50.5</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 4</span> 2017-04-28        49.3</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 5</span> 2017-05-31        48.3</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 6</span> 2017-06-30        46.0</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 7</span> 2017-07-31        50.2</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 8</span> 2017-08-31        47.3</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;"> 9</span> 2017-09-29        51.7</span></span>
+<span><span class="co">## <span style="color: #BCBCBC;">10</span> 2017-10-31        54.4</span></span>
+<span><span class="co">## <span style="color: #949494;"># ℹ 110 more rows</span></span></span></code></pre>
 </div>
 </div>
 <div class="section level3">

@@ -131,7 +131,7 @@ aapl_prices  <- tq_get("AAPL", get = "stock.prices", from = " 1990-01-01")
 aapl_prices 
 ```
 
-    ## # A tibble: 9,296 × 8
+    ## # A tibble: 9,318 × 8
     ##    symbol date        open  high   low close    volume adjusted
     ##    <chr>  <date>     <dbl> <dbl> <dbl> <dbl>     <dbl>    <dbl>
     ##  1 AAPL   1990-01-02 0.315 0.335 0.312 0.333 183198400    0.260
@@ -144,7 +144,7 @@ aapl_prices
     ##  8 AAPL   1990-01-11 0.324 0.324 0.308 0.308 211052800    0.241
     ##  9 AAPL   1990-01-12 0.306 0.310 0.301 0.308 171897600    0.241
     ## 10 AAPL   1990-01-15 0.308 0.319 0.306 0.306 161739200    0.239
-    ## # ℹ 9,286 more rows
+    ## # ℹ 9,308 more rows
 
 We can get multiple stocks:
 
@@ -204,20 +204,20 @@ if (tibble::is_tibble(wti_price_usd)) {
 }
 ```
 
-    ## # A tibble: 2,842 × 3
+    ## # A tibble: 2,606 × 3
     ##    symbol     date       price
     ##    <chr>      <date>     <dbl>
-    ##  1 DCOILWTICO 2016-01-04  36.8
-    ##  2 DCOILWTICO 2016-01-05  36.0
-    ##  3 DCOILWTICO 2016-01-06  34.0
-    ##  4 DCOILWTICO 2016-01-07  33.3
-    ##  5 DCOILWTICO 2016-01-08  33.2
-    ##  6 DCOILWTICO 2016-01-11  31.4
-    ##  7 DCOILWTICO 2016-01-12  30.4
-    ##  8 DCOILWTICO 2016-01-13  30.4
-    ##  9 DCOILWTICO 2016-01-14  31.2
-    ## 10 DCOILWTICO 2016-01-15  29.4
-    ## # ℹ 2,832 more rows
+    ##  1 DCOILWTICO 2017-01-03  52.4
+    ##  2 DCOILWTICO 2017-01-04  53.3
+    ##  3 DCOILWTICO 2017-01-05  53.8
+    ##  4 DCOILWTICO 2017-01-06  54.0
+    ##  5 DCOILWTICO 2017-01-09  52.0
+    ##  6 DCOILWTICO 2017-01-10  50.8
+    ##  7 DCOILWTICO 2017-01-11  52.2
+    ##  8 DCOILWTICO 2017-01-12  53.0
+    ##  9 DCOILWTICO 2017-01-13  52.4
+    ## 10 DCOILWTICO 2017-01-16  NA  
+    ## # ℹ 2,596 more rows
 
 ### 2.3 Nasdaq Data Link (Quandl) API
 
@@ -568,20 +568,20 @@ if (tibble::is_tibble(wti_prices)) {
 }
 ```
 
-    ## # A tibble: 131 × 2
+    ## # A tibble: 120 × 2
     ##    date       `WTI Price`
     ##    <date>           <dbl>
-    ##  1 2016-01-29        33.7
-    ##  2 2016-02-29        32.7
-    ##  3 2016-03-31        36.9
-    ##  4 2016-04-29        46.0
-    ##  5 2016-05-31        49.1
-    ##  6 2016-06-30        48.3
-    ##  7 2016-07-29        41.5
-    ##  8 2016-08-31        44.7
-    ##  9 2016-09-30        47.7
-    ## 10 2016-10-31        46.8
-    ## # ℹ 121 more rows
+    ##  1 2017-01-31        52.8
+    ##  2 2017-02-28        54  
+    ##  3 2017-03-31        50.5
+    ##  4 2017-04-28        49.3
+    ##  5 2017-05-31        48.3
+    ##  6 2017-06-30        46.0
+    ##  7 2017-07-31        50.2
+    ##  8 2017-08-31        47.3
+    ##  9 2017-09-29        51.7
+    ## 10 2017-10-31        54.4
+    ## # ℹ 110 more rows
 
 ### 3.2 Mutate Quantitative Data, tq_mutate
 
